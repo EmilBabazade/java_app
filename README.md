@@ -1,0 +1,1 @@
+spring-example-project is from https://github.com/docker-hy/material-applications/tree/main/spring-example-project
